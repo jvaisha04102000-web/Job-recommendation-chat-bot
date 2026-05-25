@@ -1,0 +1,38 @@
+job_title,skills,category,description
+Data Analyst,python sql excel powerbi pandas,data science,Analyze data and create reports
+Data Scientist,python machine learning pandas numpy deep learning,data science,Build AI and ML models
+Machine Learning Engineer,python tensorflow scikit-learn ai,data science,Develop machine learning systems
+Business Analyst,excel sql communication powerpoint,analytics,Business process analysis
+Python Developer,python flask django api mysql,software development,Backend web development
+Frontend Developer,html css javascript react bootstrap,software development,Frontend UI development
+Full Stack Developer,html css javascript python flask mysql,software development,Full stack application development
+Java Developer,java spring mysql api,software development,Enterprise software development
+Cloud Engineer,aws azure devops linux docker,cloud computing,Manage cloud infrastructure
+DevOps Engineer,docker kubernetes jenkins linux aws,cloud computing,Deployment automation
+Cyber Security Analyst,network security ethical hacking kali linux,cyber security,Protect systems from attacks
+AI Engineer,python deep learning tensorflow ai,data science,Build AI applications
+Database Administrator,mysql oracle sql database backup,database,Manage organizational databases
+Software Tester,manual testing selenium automation bug tracking,testing,Test software applications
+UI UX Designer,figma adobe xd wireframe prototyping,design,Design user experience interfaces
+Digital Marketing Executive,seo sem social media marketing,digital marketing,Online brand marketing
+HR Analyst,excel communication recruitment analytics,human resources,Employee analytics and hiring
+Financial Analyst,finance excel forecasting powerbi,finance,Financial data analysis
+Healthcare Data Analyst,python healthcare analytics sql,data science,Hospital and medical analytics
+Airline Data Analyst,python sql aviation analytics,data science,Analyze airline operational data
+Government Data Analyst,excel sql reporting statistics,government,Government department analytics
+Banking Analyst,banking finance sql risk analysis,finance,Banking and financial reporting
+Network Engineer,networking cisco routing switching,networking,Manage computer networks
+Mobile App Developer,flutter android ios dart,mobile development,Build mobile applications
+Game Developer,unity c# game design animation,game development,Create games and simulations
+Blockchain Developer,blockchain solidity ethereum web3,blockchain,Develop blockchain applications
+Data Engineer,python sql spark hadoop etl,big data,Build data pipelines
+Big Data Analyst,hadoop spark hive python,big data,Analyze massive datasets
+Embedded Engineer,c embedded systems microcontroller iot,electronics,Develop embedded systems
+IoT Developer,iot sensors raspberry pi arduino python,iot,Smart device development
+Robotics Engineer,robotics python automation ai,robotics,Develop robotic systems
+Technical Support Engineer,troubleshooting networking customer support,it support,Provide technical support
+System Administrator,linux windows server networking,it administration,Manage IT systems
+SAP Consultant,sap erp business process enterprise,sap,Implement SAP solutions
+Content Writer,writing seo communication blogging,content,Create written content
+Video Editor,premiere pro after effects editing media,media,Edit professional videos
+Graphic Designer,photoshop illustrator creativity branding,design,Create visual branding content
